@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chinmay Kumar Dutta — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <div class="brand">
+        <div class="logo">CK</div>
+        <div>
+          <div style="font-weight:800;color:#dfeeff">Chinmay Kumar Dutta</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px">Full Stack • Web Design • Photo Editing</div>
+        </div>
+      </div>
+      <div class="links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card fade-up">
+        <div class="intro">
+          <h1>Hello — I’m <span class="name">Chinmay Kumar Dutta</span></h1>
+          <div class="tagline">I build beautiful web experiences and craft clean backend systems.</div>
+
+          <div class="typing" aria-live="polite"> 
+            <span id="typed"></span><span class="cursor"></span>
+          </div>
+
+          <p style="color:var(--muted);margin-top:18px">I am a CSE student with knowledge of frontend, backend and databases. I enjoy turning ideas into clean, fast web apps.</p>
+
+          <div class="cta">
+            <a class="btn" href="#projects">See projects</a>
+            <button class="btn-light" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact me</button>
+          </div>
+        </div>
+
+        <div style="margin-top:22px;display:flex;gap:16px;flex-wrap:wrap">
+          <div class="card slide-left" style="flex:1;min-width:160px">
+            <div style="font-size:12px;color:var(--muted)">Experience</div>
+            <div style="font-weight:800;font-size:18px;margin-top:6px">Learning & Building</div>
+          </div>
+          <div class="card slide-left" style="min-width:160px">
+            <div style="font-size:12px;color:var(--muted)">Top Tech</div>
+            <div style="font-weight:800;font-size:18px;margin-top:6px">React • Node • MongoDB</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="profile fade-up">
+        <div class="profile-img">
+          <!-- Demo image (replace with your image) -->
+          <img id="profilePhoto" src="/img/175990468815419853.png" alt="Chinmay Kumar Dutta">
+        </div>
+        <div>
+          <h3>Chinmay Kumar Dutta</h3>
+          <p>Student — CSE | Full Stack Developer</p>
+          <p style="margin-top:8px;color:var(--muted);font-size:13px">Email: <a href="mailto:chinmaykumardutta08@gmail.com">chinmaykumardutta08@gmail.com</a></p>
+          <div style="margin-top:12px;display:flex;gap:8px;justify-content:center">
+            <a class="btn-light" href="https://github.com/chinmay-dutta" target="_blank">GitHub</a>
+            <a class="btn" style="background:transparent;color:var(--accent);border:1px solid rgba(13,110,253,0.15)" href="https://www.linkedin.com/in/chinmay-kumar-dutta-73a22329b/" target="_blank">LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- SKILLS & PROJECTS -->
+    <section class="grid-2">
+      <div class="card fade-up" id="skills">
+        <h3>Skills</h3>
+        <p style="color:var(--muted);margin-top:6px">A quick view of my technical strengths.</p>
+        <div style="margin-top:14px">
+          <div class="skill">
+            <div class="row"><div>HTML</div><div class="percent">90%</div></div>
+            <div class="bar"><i data-value="90"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="row"><div>CSS</div><div class="percent">85%</div></div>
+            <div class="bar"><i data-value="85"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="row"><div>JavaScript</div><div class="percent">80%</div></div>
+            <div class="bar"><i data-value="80"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="row"><div>React</div><div class="percent">80%</div></div>
+            <div class="bar"><i data-value="80"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="row"><div>Java</div><div class="percent">80%</div></div>
+            <div class="bar"><i data-value="80"></i></div>
+          </div>
+
+          <div class="skill">
+            <div class="row"><div>SQL</div><div class="percent">85%</div></div>
+            <div class="bar"><i data-value="85"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up" id="projects">
+        <h3>Projects</h3>
+        <p style="color:var(--muted);margin-top:6px">Two of my important projects — links are placeholders you can update.</p>
+
+        <div class="projects" style="margin-top:12px">
+          <div class="project">
+            <h4>Hotel Management System</h4>
+            <p style="color:var(--muted);margin-top:8px">A frontend-driven hotel booking UI built with HTML, CSS & vanilla JavaScript — booking flow, room gallery and client-side validation.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div style="margin-top:10px"><a href="#" target="_blank">Live demo (add link)</a></div>
+          </div>
+
+          <div class="project">
+            <h4>Job Portal Website (Major Project)</h4>
+            <p style="color:var(--muted);margin-top:8px">A full stack job portal built with React, Node.js, Express and MongoDB. Features: user auth, job CRUD, filters and admin panel.</p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Node</span>
+              <span class="tag">MongoDB</span>
+            </div>
+            <div style="margin-top:10px"><a href="#" target="_blank">Repo / Demo</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card fade-up" style="margin-top:28px">
+      <h3>Get in touch</h3>
+      <p style="color:var(--muted);margin-top:6px">I'm open to freelance projects and full-time roles. Reach me via email or LinkedIn.</p>
+
+      <div style="display:flex;gap:22px;margin-top:18px;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px">
+          <div class="contact-list">
+            <div class="contact-item"><strong>Email:</strong>&nbsp;<a href="mailto:chinmaykumardutta08@gmail.com">chinmaykumardutta08@gmail.com</a></div>
+            <div class="contact-item"><strong>GitHub:</strong>&nbsp;<a href="https://github.com/chinmay-dutta" target="_blank">github.com/chinmay-dutta</a></div>
+            <div class="contact-item"><strong>LinkedIn:</strong>&nbsp;<a href="https://www.linkedin.com/in/chinmay-kumar-dutta-73a22329b/" target="_blank">profile</a></div>
+          </div>
+        </div>
+
+        <form style="flex:1;min-width:260px" onsubmit="event.preventDefault();alert('This is a demo form — replace handler with your backend or Formspree')">
+          <div style="display:flex;gap:8px;margin-bottom:8px">
+            <input required type="text" placeholder="Your name" style="flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#fff"> 
+            <input required type="email" placeholder="Your email" style="flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#fff">
+          </div>
+          <textarea required placeholder="Message" rows="4" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#fff"></textarea>
+          <div style="margin-top:8px"><button class="btn" type="submit">Send message</button></div>
+        </form>
+      </div>
+
+    </section>
+
+    <footer>
+      © <span id="year"></span> Chinmay Kumar Dutta • Designed in blue.
+    </footer>
+  </main>
+
+  <script>
+    // Typing animation (cycles through the three roles, typed one by one)
+    const roles = ["Full Stack Developer","Web Designer","Photo Editor"];
+    const typedEl = document.getElementById('typed');
+    let rIndex = 0, chIndex = 0, deleting=false;
+
+    function tick(){
+      const current = roles[rIndex];
+      if(!deleting){
+        chIndex++;
+        typedEl.textContent = current.slice(0,chIndex);
+        if(chIndex === current.length){
+          deleting = true;
+          setTimeout(tick, 900);
+          return;
+        }
+      } else {
+        chIndex--;
+        typedEl.textContent = current.slice(0,chIndex);
+        if(chIndex === 0){
+          deleting = false;
+          rIndex = (rIndex+1) % roles.length;
+        }
+      }
+      setTimeout(tick, deleting ? 50 : 90);
+    }
+    setTimeout(tick, 600);
+
+    // Fill skill bars when in view
+    const bars = document.querySelectorAll('.bar > i');
+    const io = new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          const el = entry.target;
+          const v = el.getAttribute('data-value');
+          el.style.width = v + '%';
+        }
+      });
+    },{threshold:0.4});
+    bars.forEach(b=>io.observe(b));
+
+    // simple in-view anims for fade-up / slide-left
+    const inview = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){
+          e.target.classList.add('inview');
+        }
+      })
+    },{threshold:0.12});
+    document.querySelectorAll('.fade-up, .slide-left').forEach(n=>inview.observe(n));
+
+    // footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Helpful small helper: click on profile image to preview replacement
+    document.getElementById('profilePhoto').addEventListener('click',()=>{
+      const url = prompt('Paste the image URL to replace the profile photo (or cancel):');
+      if(url) document.getElementById('profilePhoto').src = url;
+    });
+  </script>
+</body>
+</html>
